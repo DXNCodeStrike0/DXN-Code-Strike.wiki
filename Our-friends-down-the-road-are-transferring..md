@@ -1,0 +1,3 @@
+Our friends down the road are transferring. The moving truck and storage POD have been out of doors their home since the early hours of morning. Lots of commotion as they create <a href="https://foodpenther.com/dxn-code-strike/">DXN Code Strike</a>   stuff out to take with them or positioned into garage. The day is a lovely one, the solar shining brightly with a mild breeze. It seems extra like springtime than wintry weather. You could not ask for a better day to move. No issues of rain or cold. With my home windows thrown open for fresh air, .
+
+[https://foodpenther.com/dxn-code-strike/](https://foodpenther.com/dxn-code-strike/)
